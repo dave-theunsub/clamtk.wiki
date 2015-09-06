@@ -6,8 +6,10 @@ Need assistance? Please use email or [this link](https://github.com/dave-theunsu
   
 From this page, you can download Fedora and CentOS rpms as well as Debian and Ubuntu debs. There are builds for older distributions such as Ubuntu 12.04 and CentOS 6. You can also install thunar-sendto-clamtk, nemo-sendto-clamtk, clamtk-gnome, or clamtk-kde if you like to have a right-click, context menu in your file manager.  
   
-The builds on this page utilize Gtk2. A build with a new design using Gtk3 is underway.  
-[imgur link of preview version 6](https://imgur.com/a/2xwEF) 
+The builds on this page utilize Gtk2. A build with a new design using Gtk3 is [underway](https://imgur.com/a/2xwEF).  
   
 [Downloads](https://github.com/dave-theunsub/clamtk/wiki/Downloads) | 
-[Report an issue or request](https://github.com/dave-theunsub/clamtk/issues)  
+[Report an issue or request](https://github.com/dave-theunsub/clamtk/issues)
+  
+[Email contact](mailto:dave.nerd@gmail.com) | 
+[GPG key 0x6ADA59DE](http://davem.fedorapeople.org/dave.m.gpg.key.asc)
