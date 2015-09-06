@@ -12,4 +12,4 @@ The builds on this page utilize Gtk2. A build with a new design using Gtk3 is [u
 [Report an issue or request](https://github.com/dave-theunsub/clamtk/issues)
   
 [Email contact](mailto:dave.nerd@gmail.com) | 
-[GPG key 0x6ADA59DE](http://davem.fedorapeople.org/dave.m.gpg.key.asc)
+[GPG key](http://davem.fedorapeople.org/dave.m.gpg.key.asc)
