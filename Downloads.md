@@ -1,5 +1,5 @@
-#### Download ClamTk (**5.19**)  
-
+#### ClamTk  
+The latest version is **5.19**.  Select a version below:
 ***  
 
 [Fedora rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.19-1.fc.noarch.rpm) | 
@@ -10,7 +10,7 @@
 [Source](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.19.tar.gz) | 
 [Legacy source](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk_5.19-1.legacy_all.deb)  
   
-#### ClamTk Add-ons   
+#### Add-ons   
 
 ***  
 
