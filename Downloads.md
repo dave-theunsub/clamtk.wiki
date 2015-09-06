@@ -1,0 +1,32 @@
+### Main program  
+  
+[Fedora rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.19-1.fc.noarch.rpm) | 
+[CentOS 7 rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.19-1.el7.noarch.rpm) | 
+[CentOS 6 rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.19-1.el6.noarch.rpm) | 
+[Debian/Ubuntu 14/15 deb](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk_5.19-1_all.deb) | 
+[Ubuntu 12 Legacy deb](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk_5.19-1.legacy_all.deb)  
+[Source](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.19.tar.gz) | 
+[Legacy source](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk_5.19-1.legacy_all.deb)  
+  
+### Add-ons    
+* XFCE (**0.05**)  
+[Fedora](https://bitbucket.org/dave_theunsub/thunar-sendto-clamtk/downloads/thunar-sendto-clamtk-0.05-1.fc.noarch.rpm) | 
+[CentOS 6](https://bitbucket.org/dave_theunsub/thunar-sendto-clamtk/downloads/thunar-sendto-clamtk-0.05-1.el6.noarch.rpm) | 
+[Debian/Ubuntu](https://bitbucket.org/dave_theunsub/thunar-sendto-clamtk/downloads/thunar-sendto-clamtk_0.05-1_all.deb) | 
+[Source](https://bitbucket.org/dave_theunsub/thunar-sendto-clamtk/downloads/thunar-sendto-clamtk-0.05.tar.gz)  
+  
+* KDE (**0.16**)  
+[Fedora](https://bitbucket.org/dave_theunsub/clamtk-kde/downloads/clamtk-kde-0.16-1.fc.noarch.rpm) | 
+[CentOS 6](https://bitbucket.org/dave_theunsub/clamtk-kde/downloads/clamtk-kde-0.16-1.el6.noarch.rpm) | 
+[Debian/Ubuntu](https://bitbucket.org/dave_theunsub/clamtk-kde/downloads/clamtk-kde_0.16-1_all.deb) | 
+[Source](https://bitbucket.org/dave_theunsub/clamtk-kde/downloads/clamtk-kde-0.16.tar.gz)  
+
+* Nemo (**0.02**)  
+[Fedora](https://bitbucket.org/dave_theunsub/nemo-sendto-clamtk/downloads/nemo-sendto-clamtk-0.02-1.fc.noarch.rpm) | 
+[Debian/Ubuntu](https://bitbucket.org/dave_theunsub/nemo-sendto-clamtk/downloads/nemo-sendto-clamtk_0.02-1_all.deb) | 
+[Source](https://bitbucket.org/dave_theunsub/nemo-sendto-clamtk/downloads/nemo-sendto-clamtk-0.02.tar.gz)  
+  
+* Gnome (**0.01**)  
+[Fedora](https://bitbucket.org/dave_theunsub/clamtk-nautilus/downloads/clamtk-nautilus-0.01-1.fc.noarch.rpm) | 
+[Debian/Ubuntu](https://bitbucket.org/dave_theunsub/clamtk-nautilus/downloads/clamtk-nautilus_0.01-1_all.deb) | 
+[Source](https://bitbucket.org/dave_theunsub/clamtk-nautilus/downloads/clamtk-nautilus-0.01.tar.gz)  
