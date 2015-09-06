@@ -9,3 +9,5 @@ From this page, you can download Fedora and CentOS rpms as well as Debian and Ub
 The builds on this page utilize Gtk2. A build with a new design using Gtk3 is underway.  
 [imgur link of preview version 6](https://imgur.com/a/2xwEF) 
   
+[Downloads](https://github.com/dave-theunsub/clamtk/wiki/Downloads) | 
+[Report an issue or request](https://github.com/dave-theunsub/clamtk/issues)  
