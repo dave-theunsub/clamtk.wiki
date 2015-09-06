@@ -1,5 +1,7 @@
-### Main program  
-  
+#### Download ClamTk (**5.19**)  
+
+***  
+
 [Fedora rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.19-1.fc.noarch.rpm) | 
 [CentOS 7 rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.19-1.el7.noarch.rpm) | 
 [CentOS 6 rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.19-1.el6.noarch.rpm) | 
@@ -8,7 +10,10 @@
 [Source](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.19.tar.gz) | 
 [Legacy source](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk_5.19-1.legacy_all.deb)  
   
-### Add-ons    
+#### ClamTk Add-ons   
+
+***  
+
 * XFCE (**0.05**)  
 [Fedora](https://bitbucket.org/dave_theunsub/thunar-sendto-clamtk/downloads/thunar-sendto-clamtk-0.05-1.fc.noarch.rpm) | 
 [CentOS 6](https://bitbucket.org/dave_theunsub/thunar-sendto-clamtk/downloads/thunar-sendto-clamtk-0.05-1.el6.noarch.rpm) | 
