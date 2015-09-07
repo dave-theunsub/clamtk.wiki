@@ -1,5 +1,5 @@
 #### ClamTk  
-The latest version is **5.19**.  Select a version below:
+The latest version is **5.19**.  Read the [changelog](https://github.com/dave-theunsub/clamtk/blob/master/CHANGES) and select a version below:
 ***  
 
 [Fedora rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.19-1.fc.noarch.rpm) | 
@@ -35,3 +35,11 @@ The latest version is **5.19**.  Select a version below:
 [Fedora](https://bitbucket.org/dave_theunsub/clamtk-nautilus/downloads/clamtk-nautilus-0.01-1.fc.noarch.rpm) | 
 [Debian/Ubuntu](https://bitbucket.org/dave_theunsub/clamtk-nautilus/downloads/clamtk-nautilus_0.01-1_all.deb) | 
 [Source](https://bitbucket.org/dave_theunsub/clamtk-nautilus/downloads/clamtk-nautilus-0.01.tar.gz)  
+
+#### Unofficial/Other downloads links  
+
+***  
+
+[Arch Linux](https://aur.archlinux.org/packages/clamtk) | 
+[Mint Linux](http://community.linuxmint.com/software/view/clamtk) | 
+[openSUSE](http://software.opensuse.org/package/clamtk) | 
