@@ -6,7 +6,7 @@ This page provides information on and downloads for ClamTk and some associated p
   
 Need assistance? Please use email or [this link](https://github.com/dave-theunsub/clamtk/issues). The wiki pages are not a substitute for this.  
   
-From this page, you can download Fedora and CentOS rpms as well as Debian and Ubuntu debs. There are builds for older distributions such as Ubuntu 12.04 and CentOS 6. You can also install thunar-sendto-clamtk, nemo-sendto-clamtk, clamtk-gnome, or clamtk-kde if you like to have a right-click, context menu in your file manager.  
+From this site, there are links to download Fedora and CentOS rpms as well as Debian and Ubuntu debs. There are builds for older distributions such as Ubuntu 12.04 and CentOS 6. You can also install thunar-sendto-clamtk, nemo-sendto-clamtk, clamtk-gnome, or clamtk-kde if you like to have a right-click context menu in your file manager.  
   
 These builds utilize Gtk2. A build with a new design using Gtk3 is [underway](https://imgur.com/a/2xwEF).  
   
