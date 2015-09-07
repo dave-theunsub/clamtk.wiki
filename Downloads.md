@@ -40,6 +40,8 @@ Select a version below:
 [Debian/Ubuntu](https://bitbucket.org/dave_theunsub/clamtk-nautilus/downloads/clamtk-nautilus_0.01-1_all.deb) | 
 [Source](https://bitbucket.org/dave_theunsub/clamtk-nautilus/downloads/clamtk-nautilus-0.01.tar.gz)  
 
+See also installation notes for Ubuntu [here](https://github.com/dave-theunsub/clamtk/wiki/Ubuntu-(clamtk-gnome)).  
+
 #### Unofficial/Other downloads links  
 
 ***  
