@@ -1,3 +1,5 @@
+![clamtk logo](https://github.com/dave-theunsub/clamtk/blob/master/images/clamtk.png)  
+  
 ClamTk is a graphical front-end for ClamAV using Perl and Gtk libraries. It is designed to be an easy-to-use, lightweight, on-demand antivirus scanner for Linux systems. February 2015 marks our eleventh year!  
   
 This page provides information on and downloads for ClamTk and some associated programs - notably, thunar-sendto-clamtk, nemo-sendto-clamtk, and clamtk-kde, which provide context menu functionality for file managers.  
