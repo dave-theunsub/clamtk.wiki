@@ -11,7 +11,7 @@ Virustotal was kind enough to let us use their API for submitting suspicious fil
 
 * [Fedora ClamTk App page](https://apps.fedoraproject.org/packages/clamtk)  
 
-* [Perl Gtk3 demos page](https://github.com/dave-theunsub/gtk3-perl-demos)
+* [Perl Gtk3 demos page](https://github.com/dave-theunsub/gtk3-perl-demos)  
 If you'd like to get started using Gtk3 with your Perl, check out the demos I (and others) have written.  
 
 * [My GPG key](http://davem.fedorapeople.org/dave.m.gpg.key.asc)  
