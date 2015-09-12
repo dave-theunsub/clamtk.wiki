@@ -16,3 +16,6 @@ If you'd like to get started using Gtk3 with your Perl, check out the demos I (a
 
 * [My GPG key](http://davem.fedorapeople.org/dave.m.gpg.key.asc)  
 Here's my GPG key if you're interested.  
+
+* [Fedora badges](https://badges.fedoraproject.org/user/davem)  
+Not very exciting.
