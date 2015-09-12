@@ -14,7 +14,7 @@ Select a version below:
 [Debian/Ubuntu 14/15 deb](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk_5.20-1_all.deb) | 
 [Ubuntu 12 Legacy deb](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk_5.20-1.legacy_all.deb)  
 [Source](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.20.tar.gz) | 
-[Legacy source](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk_5.20-1.legacy_all.deb) 
+[Legacy source](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk-5.20-1.legacy.tar.gz) 
 
 [MD5sums / SHA256sums ](https://github.com/dave-theunsub/clamtk/wiki/ClamTk-Hashes) 
   
