@@ -38,9 +38,9 @@ Select a version below:
 [Source](https://bitbucket.org/dave_theunsub/nemo-sendto-clamtk/downloads/nemo-sendto-clamtk-0.02.tar.gz)  
   
 * Gnome (**0.01**)  
-[Fedora](https://bitbucket.org/dave_theunsub/clamtk-nautilus/downloads/clamtk-nautilus-0.01-1.fc.noarch.rpm) | 
-[Debian/Ubuntu](https://bitbucket.org/dave_theunsub/clamtk-nautilus/downloads/clamtk-nautilus_0.01-1_all.deb) | 
-[Source](https://bitbucket.org/dave_theunsub/clamtk-nautilus/downloads/clamtk-nautilus-0.01.tar.gz) | 
+[Fedora](https://bitbucket.org/dave_theunsub/clamtk-gnome/downloads/clamtk-gnome-0.01-1.fc.noarch.rpm) | 
+[Debian/Ubuntu](https://bitbucket.org/dave_theunsub/clamtk-gnome/downloads/clamtk-gnome_0.01-1_all.deb) | 
+[Source](https://bitbucket.org/dave_theunsub/clamtk-gnome/downloads/clamtk-gnome-0.01.tar.gz) | 
 [Install notes for Ubuntu](https://github.com/dave-theunsub/clamtk/wiki/Ubuntu-(clamtk-gnome))   
   
 #### Unofficial/Other downloads links  
