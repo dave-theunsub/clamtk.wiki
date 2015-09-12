@@ -3,6 +3,8 @@
 ***  
   
 The latest version is **5.20**.  See [what's new](https://github.com/dave-theunsub/clamtk/wiki/New) or see the entire [changelog](https://raw.githubusercontent.com/dave-theunsub/clamtk/master/CHANGES).  
+
+*The links have been fixed... sorry!*
   
 Select a version below:  
   
