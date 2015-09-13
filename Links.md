@@ -1,4 +1,7 @@
 The following is a list of important and/or related links:  
+
+* [ClamAV](https://clamav.net)  
+ClamAV is the project everything else revolves around.
   
 * [Launchpad project page](https://launchpad.net/clamtk)  
 Among other things, Launchpad handles all the translation files.  
