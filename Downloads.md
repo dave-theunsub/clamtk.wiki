@@ -14,7 +14,7 @@ Select a version below:
 [Source](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.21.tar.gz) | 
 [Legacy source](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk-5.21-1.legacy.tar.gz) 
 
-[MD5sums / SHA256sums ](https://github.com/dave-theunsub/clamtk/wiki/ClamTk-Hashes) 
+Here are the [MD5sums / SHA256sums ](https://github.com/dave-theunsub/clamtk/wiki/ClamTk-Hashes) to check once you download a package.
   
 #### Add-ons   
 
