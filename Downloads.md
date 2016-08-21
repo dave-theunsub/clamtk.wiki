@@ -2,19 +2,17 @@
 
 ***  
   
-The latest version is **5.20**.  See [what's new](https://github.com/dave-theunsub/clamtk/wiki/New) or see the entire [changelog](https://raw.githubusercontent.com/dave-theunsub/clamtk/master/CHANGES).  
-
-*The links have been fixed... sorry!*
+The latest version is **5.21**.  See [what's new](https://github.com/dave-theunsub/clamtk/wiki/New) or see the entire [changelog](https://raw.githubusercontent.com/dave-theunsub/clamtk/master/CHANGES).
   
 Select a version below:  
   
-[Fedora rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.20-1.fc.noarch.rpm) | 
-[CentOS 7 rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.20-1.el7.noarch.rpm) | 
-[CentOS 6 rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.20-1.el6.noarch.rpm) | 
-[Debian/Ubuntu 14/15 deb](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk_5.20-1_all.deb) | 
-[Ubuntu 12 Legacy deb](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk_5.20-1.legacy_all.deb)  
-[Source](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.20.tar.gz) | 
-[Legacy source](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk-5.20-1.legacy.tar.gz) 
+[Fedora rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.21-1.fc.noarch.rpm) | 
+[CentOS 7 rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.21-1.el7.noarch.rpm) | 
+[CentOS 6 rpm](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.21-1.el6.noarch.rpm) | 
+[Debian/Ubuntu 15/16 deb](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk_5.21-1_all.deb) | 
+[Ubuntu 12 Legacy deb](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk_5.21-1.legacy_all.deb)  
+[Source](https://bitbucket.org/dave_theunsub/clamtk/downloads/clamtk-5.21.tar.gz) | 
+[Legacy source](https://bitbucket.org/dave_theunsub/clamtk-legacy/downloads/clamtk-5.21-1.legacy.tar.gz) 
 
 [MD5sums / SHA256sums ](https://github.com/dave-theunsub/clamtk/wiki/ClamTk-Hashes) 
   
