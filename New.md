@@ -1,12 +1,15 @@
 ### What's New  
 
+        * Update man pages to include updated URLs for bug reporting
+        * Explicitly add archive scanning (Github #59)
+        * Removed most monospacing as requested
+        * Improved text layout
+        * Updated language files (ja), Indonesian (id), Polish (pl),
+          Esperanto (eo), Spanish (es), Danish (da), Malay (ms)
 
 ***  
 
-Version **5.20**    
-  
-* Remove nautilus as dependency for clamtk (BZ #1260284)  
-* Updated language files: Khmer (km), Thai (th), Lao (lo), French (fr)  
+Version **5.21**
 
 You can see the entire changelog [here](https://raw.githubusercontent.com/dave-theunsub/clamtk/master/CHANGES).  
 
