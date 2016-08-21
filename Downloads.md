@@ -2,7 +2,7 @@
 
 ***  
   
-The latest version is **5.21**.  See [what's new](https://github.com/dave-theunsub/clamtk/wiki/New) or see the entire [changelog](https://raw.githubusercontent.com/dave-theunsub/clamtk/master/CHANGES).
+The latest version is **5.21**.  See [what's new](https://github.com/dave-theunsub/clamtk/wiki/New) or see the entire [changelog](https://raw.githubusercontent.com/dave-theunsub/clamtk/master/CHANGES).  Thanks to [BitBucket](https://bitbucket.org/) for hosting all these packages.
   
 Select a version below:  
   
